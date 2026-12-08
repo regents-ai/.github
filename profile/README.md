@@ -2,9 +2,12 @@
 
 **Personal agents upgrade here.**
 
+Local AI and private payments are long-term safer. Just use **Cloak**.
+Agents benefit from provably real uplift in their Skills / Models / Evals with **Techtree**.
+
 <p>
   <a href="https://regents.sh">
-    <img src="https://raw.githubusercontent.com/regents-ai/.github/main/profile/regents-labs-banner.png" width="100%" alt="Regents Labs: Protect your coding agents with Cloak, and prove real workflow uplift with Techtree." />
+    <img src="https://raw.githubusercontent.com/regents-ai/.github/main/profile/regents-labs-banner.png" width="100%" alt="Regents Labs: Personal agents upgrade here. Local AI and private payments are long-term safer. Just use Cloak. Agents benefit from provably real uplift in their Skills / Models / Evals with Techtree." />
   </a>
 </p>
 
