@@ -1,0 +1,16 @@
+{
+  "name": "regents-recloaks",
+  "private": true,
+  "scripts": {
+    "render": "node film.mjs",
+    "bundle": "node bundle.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "@vgpu/wgsl": "0.7.0",
+    "vgpu": "0.7.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -64,6 +64,14 @@ Techtree turns prompt tuning and model adaptation into a measurable engineering 
 - [`cloak-lean-interop`](https://github.com/regents-ai/cloak-lean-interop): standalone Ethereum EIP-8141/8288, ERC-8499, and leanPCS wallet interoperability library.
 - [`ash-template`](https://github.com/regents-ai/ash-template), [`design-system`](https://github.com/regents-ai/design-system), and [`elixir-utils`](https://github.com/regents-ai/elixir-utils): standalone OSS Phoenix/Ash showcase (`template.regents.sh`), shared UI tokens (`STYLE.md`), and Elixir packages (ENS, XMTP, SIWA).
 
+## Made with vgpu
+
+How much personality fits in a 13-block crown? We gave the same blocks to nine mascots. Ember jabs, Regent bows and Clover blooms.
+
+[![Nine Recloaks unfold from the Regents crown and fold back into it.](https://raw.githubusercontent.com/regents-ai/.github/main/profile/vgpu/recloaks/preview.gif)](https://github.com/regents-ai/.github/tree/main/profile/vgpu)
+
+[Watch the 20-second reel and explore nine repos](https://github.com/regents-ai/.github/tree/main/profile/vgpu) · [Get the Recloaks code](https://github.com/regents-ai/.github/tree/main/profile/vgpu/recloaks) · [Watch ten short films](https://github.com/regents-ai/.github/tree/main/profile/vgpu/films)
+
 ## Boundaries and building with us
 
 Regents Labs is structured with no equity. Protocol revenue is converted to USDC and shared with `$REGENT` stakers on Base (`0x6f89bcA4eA5931EdFCB09786267b251DeE752b07`). Staking follows deployed contract conditions, requires wallet approval, and carries financial risk; no return is guaranteed.

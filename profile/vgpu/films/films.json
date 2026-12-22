@@ -1,0 +1,53 @@
+[
+  {
+    "id": "basins", "name": "Techtree", "title": "Idea Basins", "href": "/techtree", "poster": 1.86,
+    "seconds": 24, "starts": [0, 9, 14],
+    "cuts": ["Local minimum", "Escape", "Global minimum"],
+    "description": "A crown stalls in a shallow basin. An uphill push carries it over the ridge, where gradient descent takes it to the lowest point."
+  },
+  {
+    "id": "cloak", "name": "Cloak", "title": "Event Horizon", "href": "/cloak", "poster": 5.8,
+    "cuts": ["Silk threads", "Eclipse", "Iris"],
+    "description": "A fold of silk wraps around a dark sphere. The last opening closes over it."
+  },
+  {
+    "id": "techtree", "name": "Techtree", "title": "High Ground", "href": "/techtree", "poster": 6.4,
+    "cuts": ["Contour map", "Ascent", "Summit"],
+    "description": "An overhead map tilts into relief. A single bright trail climbs the ridges to a peak."
+  },
+  {
+    "id": "keyfleet", "name": "Keyfleet", "title": "Formation", "href": "/keyfleet", "poster": 5.8,
+    "cuts": ["Porcelain", "Orbit", "Alignment"],
+    "description": "A close-up of porcelain pulls back to reveal a fleet of keys. The keys turn in sequence and lock into formation."
+  },
+  {
+    "id": "patchbay", "name": "Patchbay", "title": "Cross Talk", "href": "/patchbay", "poster": 5.5,
+    "cuts": ["Copper", "Braid", "Connection"],
+    "description": "A pulse runs through loose strands of copper. Two bundles twist together to carry it across a gap."
+  },
+  {
+    "id": "autolaunch", "name": "Autolaunch", "title": "Escape Velocity", "href": "/autolaunch", "poster": 4.5,
+    "cuts": ["Ignition", "Gravity well", "Liftoff"],
+    "description": "A pinprick of light bends a disc of dust around it, then stretches the stars into streaks."
+  },
+  {
+    "id": "mobile", "name": "Regents Mobile", "title": "Pocket Space", "href": "/mobile", "poster": 5.3,
+    "cuts": ["Glass edge", "Portals", "Fold"],
+    "description": "The curved edge of a screen opens into a corridor of glass. The whole corridor folds into one frame."
+  },
+  {
+    "id": "siwa", "name": "SIWA", "title": "Imprint", "href": "/siwa", "poster": 5.1,
+    "cuts": ["Ink", "Whorl", "Seal"],
+    "description": "Lines of ink gather into a whorl. A scan passes over the ridges and leaves a single signed impression."
+  },
+  {
+    "id": "protocol", "name": "Protocol", "title": "Equilibrium", "href": "/stake", "poster": 5.9,
+    "cuts": ["Weight", "Resonance", "Balance"],
+    "description": "A polished bead drops into a set of spinning rings. A ripple passes outward until the rings balance."
+  },
+  {
+    "id": "regents", "name": "Regents", "title": "Assembly", "href": "/app", "poster": 8.0,
+    "cuts": ["Ingot", "Wave", "Crown"],
+    "description": "A wave breaks across a field of gilded tiles. Thirteen blocks rise out of it to form the Regents crown."
+  }
+]

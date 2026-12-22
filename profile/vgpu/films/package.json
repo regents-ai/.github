@@ -1,0 +1,11 @@
+{
+  "name": "regents-films",
+  "private": true,
+  "scripts": {"render": "node render.mjs"},
+  "dependencies": {
+    "@vgpu/wgsl": "0.6.0",
+    "animejs": "5.0.0",
+    "playwright": "1.65.1",
+    "vgpu": "0.6.0"
+  }
+}
